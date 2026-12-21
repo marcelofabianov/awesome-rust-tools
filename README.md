@@ -103,6 +103,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 * [hurl](https://github.com/Orange-OpenSource/hurl) — Hurl, run and test HTTP requests with plain text.
 * [delta](https://github.com/dandavison/delta) — A syntax-highlighting pager for git, diff, and grep output.
 * [lurk](https://github.com/JakWai01/lurk) — A pretty (simple) alternative to strace.
+* [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Compress LLM prompts/context, estimate tokens, and track usage budgets so Claude limits last longer.
 
 
 ## Editor
